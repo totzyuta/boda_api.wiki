@@ -1,0 +1,4 @@
+- name:string
+- review:int
+- phone:string
+- comment:text
